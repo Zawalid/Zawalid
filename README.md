@@ -7,6 +7,7 @@
 <p><a href="https://rimline.zawalid.com"><img src="assets/work-rimline.svg" width="100%" alt="Rimline: trackpad edges as controls for the Mac"></a></p>
 <p><a href="https://github.com/Zawalid/Apropos"><img src="assets/work-apropos.svg" width="100%" alt="Apropos: a command palette for the Mac"></a></p>
 <p><a href="https://github.com/Zawalid/Lopper"><img src="assets/work-lopper.svg" width="100%" alt="Lopper: git cleanup for the Mac"></a></p>
+<p><a href="https://github.com/Zawalid/Cursorlight"><img src="assets/work-cursorlight.svg" width="100%" alt="Cursorlight: pointer, laser and ink for screen sharing on the Mac"></a></p>
 <p><a href="https://formatex.io"><img src="assets/work-formatex.svg" width="100%" alt="FormaTeX: LaTeX to PDF, as an editor and an API"></a></p>
 <p><a href="https://www.zawalid.com/projects/tekcircle"><img src="assets/work-tekcircle.svg" width="100%" alt="TekCircle: B2B IT talent marketplace, private work"></a></p>
 <p><a href="https://finareo.io"><img src="assets/work-finareo.svg" width="100%" alt="Finareo: AI-assisted financial audit, private work"></a></p>
