@@ -4,6 +4,7 @@
 
 ## Selected work
 
+<p><a href="https://github.com/Zawalid/Claudock"><img src="assets/work-claudock.svg" width="100%" alt="Claudock: several Claude accounts side by side"></a></p>
 <p><a href="https://github.com/Zawalid/Aright"><img src="assets/work-aright.svg" width="100%" alt="Aright: arrange your open windows with one shortcut"></a></p>
 <p><a href="https://rimline.zawalid.com"><img src="assets/work-rimline.svg" width="100%" alt="Rimline: trackpad edges as controls for the Mac"></a></p>
 <p><a href="https://github.com/Zawalid/Apropos"><img src="assets/work-apropos.svg" width="100%" alt="Apropos: a command palette for the Mac"></a></p>
